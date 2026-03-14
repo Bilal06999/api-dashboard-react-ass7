@@ -1,70 +1,76 @@
-# Getting Started with Create React App
+# API Dashboard in React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Overview
 
-## Available Scripts
+This project is a simple **React API Dashboard** that fetches user data from an external API and displays it in styled cards. The project demonstrates how to use **React Hooks** like `useState` and `useEffect` to handle data fetching, loading states, and errors.
 
-In the project directory, you can run:
+The dashboard retrieves user information and displays details such as **Name, Email, Phone, Company, and City** in a clean card-based layout.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Technologies Used
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* React JS
+* Axios
+* CSS
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Features
 
-### `npm run build`
+* Fetch data from an external API using **Axios**
+* Use **useEffect hook** for API calls
+* Display user information in responsive **cards**
+* Show **loading message** while data is being fetched
+* Handle **error states** if the API request fails
+* Styled UI with **CSS and hover effects**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## API Used
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The project uses the free public API:
 
-### `npm run eject`
+https://jsonplaceholder.typicode.com/users
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+This API provides sample user data for testing and development purposes.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```
+src/
+│
+├── index.js
+├── App.js
+├── ApiDashboard.js
+└── ApiDashboard.css
+```
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## How It Works
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. When the component loads, the **useEffect hook** runs.
+2. Axios sends a **GET request** to the API.
+3. The returned data is stored using **useState**.
+4. The user data is displayed inside **styled cards**.
+5. If the request is still processing, a **loading message** appears.
+6. If the request fails, an **error message** is shown.
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Learning Outcomes
 
-### Analyzing the Bundle Size
+* Understanding **React Hooks**
+* Using **useEffect for lifecycle management**
+* Integrating **APIs in React applications**
+* Handling **loading and error states**
+* Creating **responsive UI with CSS**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Student Assignment – React Hooks & API Integration
